@@ -1,3 +1,2 @@
-insert into student (rollNo, name, marks) values (101, 'Kiran', 79);
-insert into student (rollNo, name, marks) values (102, 'Harsh', 68);
-insert into student (rollNo, name, marks) values (103, 'Sushil', 82);
+-- Initial data (if any) can be added here
+
